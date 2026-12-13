@@ -21,7 +21,7 @@ RomM (https://romm.app) is a self-hosted server for a personal game collection. 
 - RetroAchievements: supported, with popups and leaderboards. Hardcore mode waits for RetroAchievements to approve RomP.
 - Controllers: gamepads join automatically. Every supported system has a visual layout for remapping keyboard and gamepad inputs. A list view is also available.
 - Library: filter for at least two or four players, or sort by name, date added or last played.
-- RomM 5.5 or newer supports named playthroughs and library patches for supported single-ROM cartridge games. RomM 5.5.2 or newer can also supply Steam achievement lists and global unlock rates.
+- RomM 5.5 or newer supplies console release years, save snapshots and named playthroughs. Players can browse history before their first sync and keep a patched cartridge game offline with separate saves. RomM 5.5.2 or newer can supply Steam achievements with individually revealable spoilers and worldwide unlock rates.
 - Cost: free, with no paid features, ads, tracking or accounts of its own. License: GPL-3.0-or-later.
 
 ## Links

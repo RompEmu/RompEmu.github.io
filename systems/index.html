@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Supported systems - RomP</title>
-<meta name="description" content="Every console, handheld and computer RomP plays from a RomM library, and the emulator it uses for each: 53 entries, from the Atari 2600 to the PS3 and original Xbox.">
+<meta name="description" content="See which systems RomP plays from a RomM library, which emulators it uses, and what game formats and firmware they need.">
 <meta name="theme-color" content="#111215">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://rompemu.github.io/systems/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="RomP">
 <meta property="og:title" content="Supported systems - RomP">
-<meta property="og:description" content="Every console, handheld and computer RomP plays from a RomM library, and the emulator it uses for each: 53 entries, from the Atari 2600 to the PS3 and original Xbox.">
+<meta property="og:description" content="See which systems RomP plays from a RomM library, which emulators it uses, and what game formats and firmware they need.">
 <meta property="og:url" content="https://rompemu.github.io/systems/">
 <meta property="og:image" content="https://rompemu.github.io/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,12 +34,12 @@
 
 <main class="doc">
 <h1>Supported systems</h1>
-<p class="lede">RomP plays games from your RomM library on these systems. It downloads the emulator for each one the first time you play one of its games, so there's nothing to set up.</p>
+<p class="lede">RomP plays games from your RomM library on these systems. It downloads the emulator the first time you play a game for that system.</p>
 
 <table>
   <thead><tr><th scope="col">System</th><th scope="col">Emulator</th></tr></thead>
   <tbody>
-  <tr><td>Arcade, including Neo Geo and CPS 1–3</td><td>FinalBurn Neo</td></tr>
+  <tr><td>Arcade, including Neo Geo AES and MVS, and Capcom CPS-1, CPS-2 and CPS-3</td><td>FinalBurn Neo</td></tr>
   <tr><td>Amstrad CPC</td><td>Caprice32</td></tr>
   <tr><td>Atari 2600</td><td>Stella</td></tr>
   <tr><td>Atari 5200</td><td>a5200</td></tr>
@@ -58,7 +58,8 @@
   <tr><td>DOS</td><td>DOSBox Pure</td></tr>
   <tr><td>Fairchild Channel F</td><td>FreeChaF</td></tr>
   <tr><td>Intellivision</td><td>FreeIntv</td></tr>
-  <tr><td>Magnavox Odyssey 2</td><td>O2EM</td></tr>
+  <tr><td>Magnavox Odyssey 2 and Philips Videopac G7000</td><td>O2EM</td></tr>
+  <tr><td>Philips Videopac+ G7400</td><td>O2EM</td></tr>
   <tr><td>Mega Duck / Cougar Boy</td><td>SameDuck</td></tr>
   <tr><td>MSX, MSX2 and MSX2+</td><td>blueMSX</td></tr>
   <tr><td>NEC PC Engine / TurboGrafx-16</td><td>Beetle PCE Fast</td></tr>
@@ -68,8 +69,9 @@
   <tr><td>Nintendo Entertainment System, Famicom and Famicom Disk System</td><td>Nestopia UE</td></tr>
   <tr><td>Super Nintendo and Super Famicom</td><td>Snes9x</td></tr>
   <tr><td>Nintendo 64</td><td>Mupen64Plus-Next</td></tr>
-  <tr><td>Game Boy, Game Boy Color and Game Boy Advance</td><td>mGBA</td></tr>
+  <tr><td>Game Boy, Game Boy Color, Game Boy Advance and Super Game Boy</td><td>mGBA</td></tr>
   <tr><td>Nintendo DS</td><td>melonDS DS</td></tr>
+  <tr><td>Nintendo 3DS and New Nintendo 3DS</td><td>Azahar</td></tr>
   <tr><td>Nintendo GameCube and Wii</td><td>Dolphin</td></tr>
   <tr><td>Nintendo Virtual Boy</td><td>Beetle VB</td></tr>
   <tr><td>Nintendo Game &amp; Watch</td><td>Game &amp; Watch</td></tr>
@@ -80,14 +82,15 @@
   <tr><td>Sega 32X</td><td>PicoDrive</td></tr>
   <tr><td>Sega Saturn</td><td>Beetle Saturn</td></tr>
   <tr><td>Sega Dreamcast</td><td>Flycast</td></tr>
-  <tr><td>Sega NAOMI and Atomiswave (RomM 5.5 or newer)</td><td>Flycast</td></tr>
+  <tr><td>Sega NAOMI, NAOMI 2, NAOMI GD-ROM and Sammy Atomiswave</td><td>Flycast</td></tr>
   <tr><td>SNK Neo Geo CD</td><td>NeoCD</td></tr>
   <tr><td>SNK Neo Geo Pocket and Pocket Color</td><td>Beetle NeoPop</td></tr>
-  <tr><td>Sony PlayStation</td><td>Beetle PSX HW</td></tr>
+  <tr><td>Sony PlayStation</td><td>Beetle PSX HW or SwanStation</td></tr>
   <tr><td>Sony PlayStation 2</td><td>PCSX2 on Windows and Linux, <a href="https://github.com/RompEmu/ARMSX2">ARMSX2</a> on macOS</td></tr>
   <tr><td>Sony PlayStation 3</td><td>RPCS3</td></tr>
   <tr><td>Sony PSP</td><td>PPSSPP</td></tr>
-  <tr><td>PICO-8</td><td><a href="https://github.com/RompEmu/fake-08">FAKE-08</a></td></tr>
+  <tr><td>Sony PlayStation Vita (PS Vita)</td><td>Vita3K (<a href="https://github.com/RompEmu/vita3k-libretro">RomP's build</a> on Apple silicon)</td></tr>
+  <tr><td>PICO-8</td><td><a href="https://github.com/RompEmu/fake-08">FAKE-08</a>, or your own copy of PICO-8</td></tr>
   <tr><td>TIC-80</td><td>TIC-80</td></tr>
   <tr><td>Vectrex</td><td>Vecx</td></tr>
   <tr><td>Watara Supervision</td><td>Potator</td></tr>
@@ -100,8 +103,19 @@
 <p>In <strong>Settings → General → Console order</strong>, choose <strong>Oldest first</strong> or <strong>Newest first</strong> to sort the sidebar by release year. RomM 5.5 or newer supplies the years. Consoles without a known year appear last.</p>
 
 <h2>About the emulators</h2>
-<p>All emulators except xemu and RPCS3 are <a href="https://www.libretro.com">libretro</a> cores. ARMSX2 and FAKE-08 aren't built by libretro, so RomP downloads them from RompEmu's own forks, which build them for each platform. Dolphin, PPSSPP, Flycast, Beetle PSX HW, Mupen64Plus-Next and the PS2 emulators draw through Vulkan when the computer has a working Vulkan driver, and through OpenGL otherwise. On macOS, Vulkan comes from the bundled <a href="https://github.com/KhronosGroup/MoltenVK">MoltenVK</a>. Some systems need BIOS files, which RomP takes from your RomM server's firmware. PS3 games need the PS3 system software (<code>PS3UPDAT.PUP</code>) in RomM's PS3 firmware, and play from a game folder or an ISO, or a zip or 7z of one.</p>
-<p>RomP doesn't include any games or BIOS files. Games come from your RomM server, and BIOS files from its firmware.</p>
+<p>Most emulators are <a href="https://www.libretro.com">libretro</a> cores. xemu and RPCS3 run as standalone apps. RomP provides its own builds of ARMSX2 and FAKE-08, and its own Vita3K build for Apple silicon. It checks for xemu and RPCS3 updates when you play, at most once a day. If an update fails, the game starts with the version you already have.</p>
+<p>When there's a choice of core, use <strong>Settings → Consoles → Emulator core</strong>. Beetle PSX HW and SwanStation share PlayStation memory cards, but not save states. Many 3D cores use Vulkan when available and let you choose OpenGL under <strong>Graphics</strong> in the Consoles settings. ARMSX2 requires Vulkan. On macOS, Vulkan comes from the bundled <a href="https://github.com/KhronosGroup/MoltenVK">MoltenVK</a>.</p>
+<p>RomP doesn't include games or BIOS files. It fetches BIOS files from your server's firmware. PS3 games need <code>PS3UPDAT.PUP</code> in RomM's PS3 firmware and play from a game folder or ISO, including a zip or 7z of either.</p>
+
+<h2>Game formats and setup</h2>
+<ul>
+  <li><strong>Nintendo 3DS:</strong> Azahar plays decrypted games, including CIAs. Each screen opens in its own window, and the mouse touches the bottom screen.</li>
+  <li><strong>PlayStation Vita:</strong> Vita3K opens games from .zip or .vpk, not .pkg. Put the Vita system software (<code>PSP2UPDAT.PUP</code>) in RomM's Vita firmware; RomP fetches it and installs it on first play.</li>
+  <li><strong>Videopac+ G7400:</strong> O2EM uses the best BIOS it finds in that platform's firmware, preferring <code>g7400.bin</code>.</li>
+  <li><strong>Arcade:</strong> RomP uses FinalBurn Neo for compatible sets in RomM’s FBNeo, FBA, MAME and AdvanceMAME folders.</li>
+  <li><strong>NAOMI and Atomiswave:</strong> Flycast plays games from RomM 5.5's <code>naomi</code>, <code>naomi2</code>, <code>naomigd</code> and <code>atomiswave</code> platforms.</li>
+  <li><strong>Official PICO-8:</strong> If you own PICO-8, choose it under <strong>Settings → Consoles → PICO-8 → Emulator</strong>. RomP looks in common install locations, or you can point it at your copy. It opens separately, without RomP's game menu, looks or save sync. Its saves are separate from FAKE-08's.</li>
+</ul>
 
 <nav class="doc-nav" aria-label="More about RomP">
   <a href="/">What RomP is</a>

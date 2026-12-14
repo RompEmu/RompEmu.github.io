@@ -34,7 +34,7 @@
   "applicationCategory": "GameApplication",
   "operatingSystem": "macOS, Windows, Linux",
   "isAccessibleForFree": true,
-  "featureList": "Plays a RomM library; installs emulators automatically; syncs saves and save states with RomM; offline play; RetroAchievements; visual controller mapping for every supported system; each game sandboxed",
+  "featureList": "Plays a RomM library; installs emulators automatically; syncs saves and save states with RomM; offline play; RetroAchievements; visual controller mapping for every supported system; sandboxed libretro emulators",
   "softwareRequirements": "A RomM server, version 5.0 or newer",
   "sameAs": ["https://github.com/RompEmu/RomP"],
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
@@ -92,7 +92,7 @@
         <span class="console" data-name="Super Famicom" data-emu="Snes9x"><img src="img/consoles/super-famicom.webp" alt="Super Famicom" loading="lazy"></span>
         <span class="console" data-name="Virtual Boy" data-emu="Beetle VB"><img src="img/consoles/virtual-boy.webp" alt="Virtual Boy" loading="lazy"></span>
         <span class="console" data-name="Sega Saturn" data-emu="Beetle Saturn"><img src="img/consoles/saturn.webp" alt="Sega Saturn" loading="lazy"></span>
-        <span class="console" data-name="PlayStation" data-emu="Beetle PSX HW"><img src="img/consoles/playstation.webp" alt="PlayStation" loading="lazy"></span>
+        <span class="console" data-name="PlayStation" data-emu="Beetle PSX HW or SwanStation"><img src="img/consoles/playstation.webp" alt="PlayStation" loading="lazy"></span>
         <span class="console" data-name="Nintendo 64" data-emu="Mupen64Plus-Next"><img src="img/consoles/n64.webp" alt="Nintendo 64" loading="lazy"></span>
         <span class="console hand" data-name="Game Boy Color" data-emu="mGBA"><img src="img/consoles/gbc.webp" alt="Game Boy Color" loading="lazy"></span>
         <span class="console" data-name="PlayStation 2" data-emu="PCSX2 or ARMSX2"><img src="img/consoles/ps2.webp" alt="PlayStation 2" loading="lazy"></span>
@@ -114,7 +114,7 @@
         <span class="console" data-name="Super Famicom" data-emu="Snes9x"><img src="img/consoles/super-famicom.webp" alt="" loading="lazy"></span>
         <span class="console" data-name="Virtual Boy" data-emu="Beetle VB"><img src="img/consoles/virtual-boy.webp" alt="" loading="lazy"></span>
         <span class="console" data-name="Sega Saturn" data-emu="Beetle Saturn"><img src="img/consoles/saturn.webp" alt="" loading="lazy"></span>
-        <span class="console" data-name="PlayStation" data-emu="Beetle PSX HW"><img src="img/consoles/playstation.webp" alt="" loading="lazy"></span>
+        <span class="console" data-name="PlayStation" data-emu="Beetle PSX HW or SwanStation"><img src="img/consoles/playstation.webp" alt="" loading="lazy"></span>
         <span class="console" data-name="Nintendo 64" data-emu="Mupen64Plus-Next"><img src="img/consoles/n64.webp" alt="" loading="lazy"></span>
         <span class="console hand" data-name="Game Boy Color" data-emu="mGBA"><img src="img/consoles/gbc.webp" alt="" loading="lazy"></span>
         <span class="console" data-name="PlayStation 2" data-emu="PCSX2 or ARMSX2"><img src="img/consoles/ps2.webp" alt="" loading="lazy"></span>
@@ -125,13 +125,13 @@
         <span class="console" data-name="PlayStation 3" data-emu="RPCS3"><img src="img/consoles/ps3.webp" alt="" loading="lazy"></span>
       </div>
     </div>
-    <p class="shelf-link">New: Atari 7800, 5200, 8-bit and ST, Atari Jaguar CD, Amstrad CPC, Commodore VIC-20, Plus/4 and 128, Amiga CD32 and CDTV, Neo Geo CD, PC-FX, Pokémon Mini, Game &amp; Watch, Watara Supervision, Mega Duck, Fairchild Channel F, TIC-80 and PICO-8.<br><a href="/systems/">See all supported systems</a></p>
+    <p class="shelf-link">Play home consoles, arcade games and home computers, plus handhelds including Nintendo 3DS and PS Vita.<br><a href="/systems/">See all supported systems</a></p>
   </section>
 
   <section class="play">
     <div class="play-head">
       <h2>Press Play</h2>
-      <p>RomP picks the right emulator for each console and sets it up for you. Games and BIOS files come from your RomM server, and games you download play offline.</p>
+      <p>RomP picks the right emulator for each console and sets it up for you. Games and BIOS files come from your RomM server, and games you download play offline. If your computer can already open RomM's library folder, you can <a href="/install/#local-library">play from it without downloading a second copy</a>.</p>
     </div>
     <div class="shot play-shot" style="--src: url(img/play-800.webp)">
       <img class="framed" src="img/play-1600.webp" srcset="img/play-800.webp 800w, img/play-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 1000px" width="1600" height="1004" loading="lazy" alt="Comix Zone running in its own window over the RomP library">
@@ -149,9 +149,11 @@
       <li>mGBA</li>
       <li>melonDS DS</li>
       <li>PPSSPP</li>
+      <li>Azahar</li>
+      <li>Vita3K</li>
       <li class="more"><a href="/systems/">Many more</a></li>
     </ul>
-    <p class="cores-note">Most run as libretro cores. ARMSX2 and FAKE-08, for PICO-8, come from RomP's own builds. xemu and RPCS3 run as standalone apps.</p>
+    <p class="cores-note">Most run as libretro cores. RomP provides builds of ARMSX2, FAKE-08 and the Apple silicon version of Vita3K. xemu and RPCS3 run as standalone apps.</p>
   </section>
 
   <section class="play romm">
@@ -165,7 +167,7 @@
       <li>Notifications in the sidebar</li>
       <li>Save sync that knows each device's version</li>
     </ul>
-    <p class="cores-note">RomP works with RomM 5.0 or newer. These need RomM 5.4.</p>
+    <p class="cores-note">RomP works with RomM 5.0 or newer. These need RomM 5.4 or newer.</p>
   </section>
 
   <section class="play romm">
@@ -182,7 +184,7 @@
     <div class="looks-head">
       <p class="eyebrow">Looks</p>
       <h2>A look for every console</h2>
-      <p>Each console starts with the screen it was played on. Change it any time from the game menu.</p>
+      <p>Each console starts with the screen it was played on. Change it any time from the game menu. Smooth pixel art or sharpen 3D games. Where CRT looks are available, choose a clean or composite signal, or try the VHS tape look. Handheld screens can show LCD ghosting, and the Vectrex glows like its vector screen.</p>
     </div>
     <div class="looks-grid">
       <figure class="switcher">
@@ -245,7 +247,7 @@
     <div>
       <p class="eyebrow">Save states</p>
       <h2>Save anywhere</h2>
-      <p>Each save state has a picture of the moment. Saves sync with RomM, so you can continue on another computer. <a href="/saves/">How save sync works</a></p>
+      <p>Each save state has a picture of the moment. Saves sync with RomM, so you can continue on another computer. With RomM 5.5 or newer, you can also restore or pin an earlier save. <a href="/saves/">How save sync works</a></p>
     </div>
   </section>
 
@@ -255,8 +257,8 @@
       <img class="framed" src="img/ds-1600.webp" srcset="img/ds-800.webp 800w, img/ds-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" width="1600" height="1004" loading="lazy" alt="Spyro: Shadow Legacy with its two screens in two windows">
     </div>
     <div>
-      <p class="eyebrow">Nintendo DS</p>
-      <h2>Two screens for DS</h2>
+      <p class="eyebrow">Nintendo DS and 3DS</p>
+      <h2>Two screens, two windows</h2>
       <p>Each screen gets its own window. The mouse is the pen.</p>
     </div>
   </section>
@@ -276,16 +278,17 @@
     <h2>Also</h2>
     <ul>
       <li>A native app, written in Rust.</li>
-      <li>Every game runs in its own sandbox.</li>
-      <li>Interface sizes of 1x, 1.5x or 2x.</li>
+      <li>Libretro games run in their own sandboxed processes.</li>
+      <li>Light and dark modes, with interface sizes of 1x, 1.5x or 2x.</li>
       <li>Gamepads, light guns, mice and keyboards.</li>
-      <li>A game menu on the Guide button or Esc.</li>
-      <li>If a save changed in two places, you choose which one to keep.</li>
+      <li>Remap controls for each console and choose your game menu shortcut.</li>
+      <li>Browse regional versions, revisions and translations on one game page.</li>
+      <li>Change discs from the game menu without losing your save.</li>
       <li>Use the two-player or four-player filter to find games listed for at least that many players. The filters also work offline.</li>
       <li>The whole app works with a controller.</li>
       <li>Picks up where you left off.</li>
-      <li>Find a console by name, and clear every filter in one click.</li>
-      <li>Tells you when a new version is out.</li>
+      <li>Updates in place with the macOS and Windows zips and the AppImage.</li>
+      <li>Keep unpacked discs to speed up repeat launches.</li>
     </ul>
   </section>
 
@@ -293,7 +296,7 @@
     <img class="download-mark" src="img/mark-320.webp" srcset="img/mark-320.webp 1x, img/mark-640.webp 2x" width="240" height="240" alt="">
     <div>
       <h2>Download RomP</h2>
-      <p>Free and open source. You need a <a href="https://romm.app">RomM</a> server, version 5.0 or newer, or 5.4 to send games to RomP. RomP doesn't include any games or BIOS files. You need your own.</p>
+      <p>Free and open source. You need a <a href="https://romm.app">RomM</a> server, version 5.0 or newer. Sending games to RomP needs RomM 5.4 or newer. RomP doesn't include any games or BIOS files. You need your own.</p>
       <a class="button" href="https://github.com/RompEmu/RomP/releases/latest" data-os-label>Download</a>
       <p class="small" data-version>macOS, Windows, Linux</p>
       <p class="small others" data-others hidden></p>

@@ -38,7 +38,7 @@
 
 <h2>What you need</h2>
 <ul>
-  <li>A RomM server, version 5.0 or newer. Sending games to RomP from RomM's Install on device needs RomM 5.4.</li>
+  <li>A RomM server, version 5.0 or newer. Sending games to RomP from RomM's Install on device needs RomM 5.4 or newer.</li>
   <li>Your own games and BIOS files on that server. RomP doesn't include any.</li>
   <li>A Mac with Apple silicon and macOS 11 or newer, or a 64-bit Intel or AMD PC with Windows or Linux.</li>
 </ul>
@@ -47,7 +47,7 @@
 <p>RomP works with RomM 5.0 or newer. Version 5.4 adds Install on device and notifications. With 5.5, you can browse <a href="/saves/#history">save history</a>, keep named playthroughs, and apply a library patch to a supported cartridge game. Steam achievement details need 5.5.2 or newer and a game with Steam achievement data.</p>
 
 <h2>macOS</h2>
-<p>Download the macOS zip from the <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a>, unzip it and move RomP to Applications. Release builds are signed and notarized by Apple.</p>
+<p>Download the macOS zip from the <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a>, unzip it and move RomP to Applications. The release app is developer-signed and notarized by Apple.</p>
 <p>Or install it with <a href="https://brew.sh">Homebrew</a>:</p>
 <p><code>brew install --cask rompemu/tap/romp</code></p>
 
@@ -67,15 +67,22 @@
 <ol>
   <li>Open RomP and enter your RomM server's address.</li>
   <li>Approve RomP in RomM, by scanning the code shown with your phone or opening the link. RomP never stores your password.</li>
-  <li>Open a game and press Play. RomP downloads the game and the emulator it needs, and fetches BIOS files from your server's firmware.</li>
+  <li>Open a game and choose Download. Once it’s ready, choose Play. RomP sets up the emulator and fetches any required BIOS files from your server’s firmware.</li>
 </ol>
+<p>If RomM lists a physical copy or the game file is missing, RomP explains why there's nothing to download. If you already downloaded the game, you can still play it.</p>
+
+<h2 id="local-library">Play from RomM's library folder</h2>
+<p>If RomM runs on this computer or its library is mounted here, choose the library folder under <strong>Settings → Storage → RomM's library on this computer</strong>. RomP plays games it finds there without downloading another copy. If the folder or a game isn't accessible, RomP downloads as usual. PS3 and Xbox games, and multi-disc games without a playlist, still need a download.</p>
+<h2>Disc games in archives</h2>
+<p>Turn on <strong>Settings → General → Keep unpacked discs</strong> to avoid unpacking zipped or .7z discs on every launch. This uses extra disk space. Removing the game or turning the setting off frees that space.</p>
 
 <h2>Updates</h2>
-<p>RomP checks GitHub once a day and tells you when a new version is out. You can turn this off in Settings. With Homebrew, <code>brew upgrade</code> updates it.</p>
+<p>RomP checks GitHub once a day for a new version. You can turn this off in Settings. For writable installs from the GitHub macOS zip, Windows zip or AppImage, <strong>Update</strong> verifies the download against GitHub's checksum, installs it and restarts RomP. On macOS, RomP only installs signed and notarized updates.</p>
+<p>Homebrew, .deb, .rpm and tar.gz installs get a notice instead. With Homebrew, <code>brew upgrade</code> updates RomP. AppImage tools such as AppImageUpdate and Gear Lever can also update the AppImage by downloading only what changed.</p>
 <p>The <a href="https://github.com/RompEmu/RomP/releases/tag/nightly">nightly build</a> has the newest changes before they're released. Nightly macOS builds aren't notarized: the first time, right-click RomP and choose Open.</p>
 
 <h2>Where RomP keeps your files</h2>
-<p>Downloaded games, saves, save states, screenshots and settings are in <code>~/Library/Application Support/Romp</code> on macOS, <code>%LOCALAPPDATA%\Romp</code> on Windows and <code>~/.local/share/Romp</code> on Linux. Sign-in tokens are kept in your system's keychain or credential store.</p>
+<p>Downloaded games, saves, save states, screenshots and settings are in <code>~/Library/Application Support/Romp</code> on macOS, <code>%LOCALAPPDATA%\Romp</code> on Windows and <code>~/.local/share/Romp</code> on Linux. Sign-in tokens are kept in your system's keychain or credential store. If none is available, as on a Steam Deck in game mode, RomP keeps them in a file only your user account can read.</p>
 
 <nav class="doc-nav" aria-label="More about RomP">
   <a href="/">What RomP is</a>

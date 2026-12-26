@@ -6,6 +6,8 @@ RomM (https://romm.app) is a self-hosted server for a personal game collection. 
 
 ## Docs
 
+- [RomP user guide](https://rompemu.github.io/RomP/): setup, controls, system guides and troubleshooting for the latest release
+- [Nightly guide](https://rompemu.github.io/RomP/nightly/): upcoming features
 - [Install](https://rompemu.github.io/install/): requirements, downloads, updates, connecting to RomM and playing from a local library folder
 - [Supported systems](https://rompemu.github.io/systems/): systems, emulators, firmware and supported formats
 - [Save sync](https://rompemu.github.io/saves/): offline play, conflicts, save history, compatibility and limits
@@ -15,7 +17,7 @@ RomM (https://romm.app) is a self-hosted server for a personal game collection. 
 
 - Platforms: macOS 11 or newer on Apple silicon; Windows and Linux on x86-64. Linux builds: AppImage, .deb, .rpm and tar.gz. Homebrew: `brew install --cask rompemu/tap/romp`.
 - Needs RomM 5.0 or newer. RomM 5.4 or newer supports Install on device and notifications. RomM 5.5 or newer adds save history, including restore and pin.
-- Emulators are downloaded automatically, including Azahar for Nintendo 3DS and Vita3K for PS Vita. PICO-8 carts can use FAKE-08 or your own copy of PICO-8.
+- Emulators are downloaded automatically, including Cemu for Wii U, Azahar for Nintendo 3DS and Vita3K for PS Vita. PICO-8 carts can use FAKE-08 or your own copy of PICO-8.
 - In-game saves and supported save states sync before and after play. RomP asks which save to keep if two devices changed it. Xbox, PS3 and official PICO-8 saves don't sync.
 - Libretro games run in separate sandboxed processes. xemu, RPCS3 and official PICO-8 run outside RomP's sandbox.
 - RetroAchievements: supported, with popups and leaderboards. Hardcore mode waits for RetroAchievements to approve RomP.

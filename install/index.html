@@ -35,52 +35,41 @@
 
 <main class="doc">
 <h1>Install RomP</h1>
-<p class="lede">RomP is a free app for macOS, Windows and Linux. It needs a <a href="https://romm.app">RomM</a> server, version 5.0 or newer, with your games on it.</p>
+<p class="lede">You'll need a <a href="https://romm.app">RomM</a> server running version 5.0 or newer. Add your games and any <a href="/RomP/latest/guides/firmware/">BIOS files they need</a> to RomM first.</p>
 
-<h2>What you need</h2>
-<ul>
-  <li>A RomM server, version 5.0 or newer. Sending games to RomP from RomM's Install on device needs RomM 5.4 or newer.</li>
-  <li>Your own games and BIOS files on that server. RomP doesn't include any.</li>
-  <li>A Mac with Apple silicon and macOS 11 or newer, or a 64-bit Intel or AMD PC with Windows or Linux.</li>
-</ul>
+<p>RomP runs on a Mac with Apple silicon and macOS 11 or newer, or a 64-bit Intel or AMD PC with Windows or Linux.</p>
 
 <h2 id="romm-versions">Which RomM version do I need?</h2>
-<p>RomP works with RomM 5.0 or newer. Version 5.4 adds Install on device and notifications. With 5.5, you can browse <a href="/saves/#history">save history</a>, keep named playthroughs, and apply a library patch to a supported cartridge game. Steam achievement details need 5.5.2 or newer and a game with Steam achievement data.</p>
+<p>You can download games, play and sync saves with RomM 5.0. Version 5.4 adds <strong>Install on device</strong> and notifications. With 5.5, you can browse <a href="/RomP/latest/guides/history/">save history</a>, name your playthroughs and play translation patches. <a href="/RomP/latest/achievements/steam/">Steam achievement details</a> need 5.5.2 or newer.</p>
 
 <h2>macOS</h2>
 <p>Download the macOS zip from the <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a>, unzip it and move RomP to Applications. The release app is developer-signed and notarized by Apple.</p>
-<p>Or install it with <a href="https://brew.sh">Homebrew</a>:</p>
+<p>You can also install RomP with <a href="https://brew.sh">Homebrew</a>.</p>
 <p><code>brew install --cask rompemu/tap/romp</code></p>
 
 <h2>Windows</h2>
-<p>Download the Windows zip from the <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a>, unzip it and open RomP. Windows builds aren't signed yet, so the first time Windows warns you: choose More info, then Run anyway.</p>
+<p>Download the Windows zip from the <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a>, choose <strong>Extract All</strong> and open <code>romp.exe</code> from the new folder. Keep the other files beside it. If Windows shows a warning, see <a href="/RomP/latest/troubleshooting/windows/">help with opening RomP on Windows</a>.</p>
 
 <h2>Linux</h2>
-<p>The <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a> has four downloads. Pick one:</p>
+<p>The <a href="https://github.com/RompEmu/RomP/releases/latest">latest release</a> has four Linux downloads.</p>
 <ul>
-  <li><strong>AppImage</strong>: one file that runs on most distributions. Make it executable and open it.</li>
-  <li><strong>.deb</strong>: for Debian, Ubuntu and their relatives.</li>
-  <li><strong>.rpm</strong>: for Fedora, openSUSE and their relatives.</li>
-  <li><strong>tar.gz</strong>: the app in a folder, to put wherever you like.</li>
+  <li>On most distributions, download the <strong>AppImage</strong> and <a href="/RomP/latest/troubleshooting/linux/">allow it to run as a program</a>.</li>
+  <li>For Debian or Ubuntu, choose the <strong>.deb</strong>.</li>
+  <li>For Fedora or openSUSE, choose the <strong>.rpm</strong>.</li>
+  <li>To run RomP from a folder of your choice, extract the <strong>tar.gz</strong> there.</li>
 </ul>
 
 <h2>Connect to your RomM server</h2>
-<ol>
-  <li>Open RomP and enter your RomM server's address.</li>
-  <li>Approve RomP in RomM, by scanning the code shown with your phone or opening the link. RomP never stores your password.</li>
-  <li>Open a game and choose Download. Once it’s ready, choose Play. RomP sets up the emulator and fetches any required BIOS files from your server’s firmware.</li>
-</ol>
-<p>If RomM lists a physical copy or the game file is missing, RomP explains why there's nothing to download. If you already downloaded the game, you can still play it.</p>
+<p>Enter the address you use to open RomM in your browser. <a href="/RomP/latest/getting-started/connect/">Approve this computer</a> in RomM, then <a href="/RomP/latest/getting-started/play/">play your first game</a>.</p>
+<p>If RomP can't reach your server, <a href="/RomP/latest/troubleshooting/connect/">check the address and connection</a>.</p>
 
 <h2 id="local-library">Play from RomM's library folder</h2>
-<p>If RomM runs on this computer or its library is mounted here, choose the library folder under <strong>Settings → Storage → RomM's library on this computer</strong>. RomP plays games it finds there without downloading another copy. If the folder or a game isn't accessible, RomP downloads as usual. PS3 and Xbox games, and multi-disc games without a playlist, still need a download.</p>
-<h2>Disc games in archives</h2>
-<p>Turn on <strong>Settings → General → Keep unpacked discs</strong> to avoid unpacking zipped or .7z discs on every launch. This uses extra disk space. Removing the game or turning the setting off frees that space.</p>
+<p>If you can open the library folder on this computer, <a href="/RomP/latest/guides/local-library/">tell RomP where to find it</a>. RomP can play most games there without downloading another copy.</p>
 
 <h2>Updates</h2>
 <p>RomP checks GitHub once a day for a new version. You can turn this off in Settings. For writable installs from the GitHub macOS zip, Windows zip or AppImage, <strong>Update</strong> verifies the download against GitHub's checksum, installs it and restarts RomP. On macOS, RomP only installs signed and notarized updates.</p>
 <p>Homebrew, .deb, .rpm and tar.gz installs get a notice instead. With Homebrew, <code>brew upgrade</code> updates RomP. AppImage tools such as AppImageUpdate and Gear Lever can also update the AppImage by downloading only what changed.</p>
-<p>The <a href="https://github.com/RompEmu/RomP/releases/tag/nightly">nightly build</a> includes the latest changes. The <a href="https://rompemu.github.io/RomP/nightly/">nightly guide</a> covers these features before release. Nightly macOS builds aren't notarized: the first time, right-click RomP and choose Open.</p>
+<p>The <a href="https://github.com/RompEmu/RomP/releases/tag/nightly">nightly build</a> includes the latest changes. The <a href="https://rompemu.github.io/RomP/nightly/">nightly guide</a> covers these features before release. Nightly macOS builds aren't notarized. See <a href="/RomP/latest/troubleshooting/mac/">what to check if macOS blocks RomP</a>.</p>
 
 <h2>Where RomP keeps your files</h2>
 <p>Downloaded games, saves, save states, screenshots and settings are in <code>~/Library/Application Support/Romp</code> on macOS, <code>%LOCALAPPDATA%\Romp</code> on Windows and <code>~/.local/share/Romp</code> on Linux. Sign-in tokens are kept in your system's keychain or credential store. If none is available, as on a Steam Deck in game mode, RomP keeps them in a file only your user account can read.</p>

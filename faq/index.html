@@ -27,7 +27,7 @@
       "name": "What is RomP?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "RomP is a free, open source desktop app for macOS, Windows and Linux that plays the games in your RomM library. You choose a game and press Play; RomP downloads the game and the right emulator, and syncs your saves with RomM."
+        "text": "RomP is a free, open source app for macOS, Windows and Linux. It plays games from your RomM library and syncs your saves. Install RomP to get started."
       }
     },
     {
@@ -35,7 +35,7 @@
       "name": "What is RomM?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "RomM is a self-hosted server for your own game collection. It organises your games with covers and details, and stores saves. RomP is a client for it: it needs a RomM server, version 5.0 or newer."
+        "text": "RomM is a server you host for your game collection. RomP connects to your server to get your games, cover art and saves. You need RomM 5.0 or newer."
       }
     },
     {
@@ -51,7 +51,7 @@
       "name": "Does RomP include games or BIOS files?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. You need your own games and BIOS files on your RomM server. RomP takes BIOS files from your server's firmware."
+        "text": "No. Add your own games and BIOS files to RomM. RomP fetches what it needs the first time you play."
       }
     },
     {
@@ -59,7 +59,7 @@
       "name": "How do I play a translation patch or hack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "On RomM 5.5 or newer, open the game page and look under Translation patches and hacks. The game needs one supported cartridge ROM and a patch your server recognises. Choose the patch and play once while connected. RomP keeps the patched copy for offline play and gives it separate saves. Choose Original game to return to the unpatched version."
+        "text": "On RomM 5.5 or newer, choose a patch on the game's page. Supported cartridge games keep separate saves for the patched copy."
       }
     },
     {
@@ -75,7 +75,7 @@
       "name": "Do I need to install or set up emulators?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. RomP downloads the emulator for a system the first time you play one of its games. Most are libretro cores; Xbox games use xemu and PS3 games use RPCS3."
+        "text": "RomP downloads the emulator the first time you play. Check the system guide for any firmware or game files you need to supply."
       }
     },
     {
@@ -91,7 +91,7 @@
       "name": "Can I play offline?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Games you've downloaded play without the server, and saves made offline sync the next time RomP reaches RomM."
+        "text": "Yes. Download the game and start it once while online so RomP can set up the emulator. Open RomP again when you're back online to sync your saves."
       }
     },
     {
@@ -99,7 +99,7 @@
       "name": "Does RomP support RetroAchievements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Sign in with your RetroAchievements account to earn achievements as you play, with popups, leaderboards, and a list on each game's page. Hardcore mode comes once RetroAchievements approves RomP, which it considers after an emulator has been public for six months; until then, unlocks count as casual."
+        "text": "Yes. Sign in to RetroAchievements to earn achievements and see leaderboards. Unlocks count as casual until RetroAchievements approves RomP for hardcore mode."
       }
     },
     {
@@ -107,7 +107,15 @@
       "name": "Does it work with a controller?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Connect a gamepad and it joins as the next player. To change a binding, open Settings, choose Players, then Customize beside your gamepad or keyboard. Under Controls for, pick a system. Select a button on its controller layout, then press the button or key you want to use. Extra actions such as disk eject appear beside the picture. Choose Show list for a text view. You can navigate RomP with a controller, and supported systems also accept light guns, mice and keyboards."
+        "text": "Yes. Connect a gamepad and it joins as the next player. You can use it to browse RomP and remap buttons for each system."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change mouse speed in a game?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Captured mouse speed applies to games that take control of the pointer, including ScummVM adventures. Your desktop mouse speed stays the same."
       }
     },
     {
@@ -139,7 +147,7 @@
       "name": "Can I send a game from RomM to RomP?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, with RomM 5.4 or newer. Choose Install on device in RomM and pick RomP; the game starts downloading straight away, or the next time RomP is open."
+        "text": "Yes. With RomM 5.4 or newer, choose Install on device and pick RomP to start a download. If RomM offers Open in app, that opens the game's page in RomP on the same computer. You decide when to download or play."
       }
     },
     {
@@ -187,40 +195,43 @@
 
 <main class="doc">
 <h1>Questions and answers</h1>
-<p class="lede">For step-by-step help, see the <a href="https://rompemu.github.io/RomP/">RomP user guide</a>. You can also ask in <a href="https://github.com/RompEmu/RomP/issues">RomP's issues on GitHub</a>.</p>
+<p class="lede">Need help with a game? Try the <a href="/RomP/latest/troubleshooting/">troubleshooting guide</a>. If you're still stuck, <a href="/RomP/latest/troubleshooting/report/">see what to include</a> when you <a href="https://github.com/RompEmu/RomP/issues">report a problem on GitHub</a>.</p>
 
 <h2>What is RomP?</h2>
-<p>RomP is a free, open source desktop app for macOS, Windows and Linux that plays the games in your RomM library. You choose a game and press Play; RomP downloads the game and the right emulator, and syncs your saves with RomM.</p>
+<p>RomP is a free, open source app for macOS, Windows and Linux. It plays games from your RomM library and syncs your saves. <a href="/install/">Install RomP</a> to get started.</p>
 
 <h2>What is RomM?</h2>
-<p><a href="https://romm.app">RomM</a> is a self-hosted server for your own game collection. It organises your games with covers and details, and stores saves. RomP is a client for it: it needs a RomM server, version 5.0 or newer.</p>
+<p><a href="https://romm.app">RomM</a> is a server you host for your game collection. RomP <a href="/RomP/latest/getting-started/connect/">connects to your server</a> to get your games, cover art and saves. You need RomM 5.0 or newer.</p>
 
 <h2>Is RomP free?</h2>
 <p>Yes, and it always will be. There are no paid features, subscriptions, ads, tracking or accounts of its own. RomP is licensed under the GPL, version 3 or later.</p>
 
 <h2>Does RomP include games or BIOS files?</h2>
-<p>No. You need your own games and BIOS files on your RomM server. RomP takes BIOS files from your server's firmware.</p>
+<p>No. Add your own games and <a href="/RomP/latest/guides/firmware/">BIOS files</a> to RomM. RomP fetches what it needs the first time you play.</p>
 
 <h2>How do I play a translation patch or hack?</h2>
-<p>On RomM 5.5 or newer, open the game page and look under Translation patches and hacks. The game needs one supported cartridge ROM and a patch your server recognises. Choose the patch and play once while connected. RomP keeps the patched copy for offline play and gives it separate saves. Choose Original game to return to the unpatched version.</p>
+<p>On RomM 5.5 or newer, <a href="/RomP/latest/playing/patches/">choose a patch</a> on the game's page. Supported cartridge games keep separate saves for the patched copy.</p>
 
 <h2>Which systems does RomP play?</h2>
 <p>More than 50, from the Atari 2600 to the PlayStation 3 and original Xbox, plus arcade games and home computers such as the Amiga, Commodore 64 and DOS. See <a href="/systems/">supported systems</a>.</p>
 
 <h2>Do I need to install or set up emulators?</h2>
-<p>No. RomP downloads the emulator for a system the first time you play one of its games. Most are libretro cores; Xbox games use xemu and PS3 games use RPCS3.</p>
+<p>RomP downloads the emulator the first time you play. Check the <a href="/RomP/latest/systems/">system guide</a> for any firmware or game files you need to supply.</p>
 
 <h2>Does RomP sync my saves?</h2>
 <p>Yes, for supported emulators. RomP syncs in-game saves and save states before and after you play. If a save changed on two devices, RomP asks which to keep. With RomM 5.5 or newer, you can restore or pin earlier saves. See <a href="/saves/">save sync</a> for details and exceptions.</p>
 
 <h2>Can I play offline?</h2>
-<p>Yes. Games you've downloaded play without the server, and saves made offline sync the next time RomP reaches RomM.</p>
+<p>Yes. Download the game and <a href="/RomP/latest/guides/offline/">start it once while online</a> so RomP can set up the emulator. Open RomP again when you're back online to sync your saves.</p>
 
 <h2>Does RomP support RetroAchievements?</h2>
-<p>Yes. Sign in with your RetroAchievements account to earn achievements as you play, with popups, leaderboards, and a list on each game's page. Hardcore mode comes once RetroAchievements approves RomP, which it considers after an emulator has been public for six months; until then, unlocks count as casual.</p>
+<p>Yes. <a href="/RomP/latest/achievements/retroachievements/">Sign in to RetroAchievements</a> to earn achievements and see leaderboards. Unlocks count as casual until RetroAchievements approves RomP for hardcore mode.</p>
 
 <h2>Does it work with a controller?</h2>
-<p>Yes. Connect a gamepad and it joins as the next player. To change a binding, open Settings, choose Players, then Customize beside your gamepad or keyboard. Under Controls for, pick a system. Select a button on its controller layout, then press the button or key you want to use. Extra actions such as disk eject appear beside the picture. Choose Show list for a text view. You can navigate RomP with a controller, and supported systems also accept light guns, mice and keyboards.</p>
+<p>Yes. Connect a gamepad and it joins as the next player. You can use it to browse RomP and <a href="/RomP/latest/guides/controller/">remap buttons for each system</a>.</p>
+
+<h2>Can I change mouse speed in a game?</h2>
+<p>Yes. <a href="/RomP/latest/troubleshooting/mouse/">Captured mouse speed</a> applies to games that take control of the pointer, including <a href="/RomP/latest/systems/scummvm/">ScummVM adventures</a>. Your desktop mouse speed stays the same.</p>
 
 <h2>How is RomP different from RetroArch?</h2>
 <p>RetroArch is a general emulator front end that you set up yourself. RomP uses many of the same libretro cores, but is built around a RomM library: it shows your server's games, downloads what you play, picks and sets up the emulator, and syncs your saves with RomM.</p>
@@ -232,7 +243,7 @@
 <p>RomP runs libretro games in separate sandboxed processes to limit what they can write and keep an emulator crash from taking down the app. What the sandbox can enforce varies by operating system. xemu, RPCS3 and the optional official PICO-8 program run outside RomP's sandbox. Use game files you trust.</p>
 
 <h2>Can I send a game from RomM to RomP?</h2>
-<p>Yes, with RomM 5.4 or newer. Choose Install on device in RomM and pick RomP; the game starts downloading straight away, or the next time RomP is open.</p>
+<p>Yes. With RomM 5.4 or newer, choose <strong>Install on device</strong> and pick RomP to start a download. If RomM offers <a href="/RomP/latest/guides/romm-links/">Open in app</a>, that opens the game's page in RomP on the same computer. You decide when to download or play.</p>
 
 <h2>Does RomP send any data about me?</h2>
 <p>No. RomP has no servers of its own and no analytics. It talks only to your RomM server, RetroAchievements if you sign in, and the places it downloads emulators and updates from. Its <a href="https://github.com/RompEmu/RomP/blob/main/PRIVACY.md">privacy policy</a> lists everything. The website and user guide use GoatCounter to count page views.</p>

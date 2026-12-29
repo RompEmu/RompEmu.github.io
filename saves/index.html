@@ -35,42 +35,30 @@
 
 <main class="doc">
 <h1>Save sync</h1>
-<p class="lede">RomP keeps your progress on your RomM server, so you can stop on one computer and carry on from another, or from another RomM client that reads the same save format.</p>
+<p class="lede">RomP checks for newer saves on RomM before you play and uploads your changes when you quit the game. Wait for the upload to finish before you switch computers.</p>
 
 <h2>What syncs</h2>
-<ul>
-  <li><strong>In-game saves</strong>: the saves a game makes itself, such as a cartridge's battery save, a memory card, or the files a DOS game writes.</li>
-  <li><strong>Save states</strong>: snapshots you make at any moment, each with a picture of the game when you saved.</li>
-  <li><strong>Play time</strong>: how long you played each game, which RomM shows on the game.</li>
-</ul>
-
-<h2>When it syncs</h2>
-<p>Before a game starts, RomP brings down any newer save from RomM. After you quit, it uploads what changed. Each game's page shows whether its save is synced with RomM, waiting to sync, or on RomM and coming down when you play.</p>
+<p>RomP syncs the saves you make inside a game, your play time and, where supported, <a href="/RomP/latest/playing/saves/">save states</a>. A save state takes you back to the exact moment you saved. If you plan to switch emulators, save inside the game first.</p>
 
 <h2>Playing offline</h2>
-<p>Downloaded games play without the server. Saves made offline wait on your computer and sync the next time RomP reaches RomM, and so does play time.</p>
+<p>Before you leave, <a href="/RomP/latest/guides/offline/">start each game once while online</a> so RomP can get the emulator and any files it needs. When you're back online, open RomP on the computer you played on to upload your progress.</p>
 
 <h2 id="history">Save history and conflicts</h2>
-<p>On RomM 5.5 or newer, the in-game save and save states sync together as a snapshot. On a new computer, open the game page and look under <strong>History</strong> before you play. You can restore an earlier snapshot or pin one you want to keep.</p>
-<p>If two devices changed the save, RomP asks which copy to use. The other stays in the game's history on RomM 5.5 or newer. With an older server, RomP keeps a local backup. When upgrading your server to 5.5, update RomP on every device so each one continues to receive save states.</p>
+<p>If you played on both computers, RomP asks which save to use and backs up the other copy. With RomM 5.5 or newer, you can <a href="/RomP/latest/guides/history/">restore an earlier save or pin one</a> in the game's history.</p>
+<p>To start over without losing your first run, <a href="/RomP/latest/guides/playthroughs/">create a playthrough</a> before you press Play. This also needs RomM 5.5 or newer.</p>
 
 <h2>When sync fails</h2>
-<p>RomP retries pending uploads every few minutes while online and the next time it starts. If you quit during an upload, it shows which game is syncing and lets you wait or quit at once. If RomM is reachable but a save can't be fetched before play, RomP asks whether to use your local save instead. When you're offline, downloaded games still start right away.</p>
-
-<h2>Keep playthroughs separate</h2>
-<p>With RomM 5.5 or newer, open the game page and choose an existing playthrough or create a named one. Each playthrough keeps its own local saves and save states, so you can start again and return to your original run later. When you play a library patch, its saves are also kept separate from the original game.</p>
+<p>If RomP can't fetch your save, the copy on this computer may be older. If you last played elsewhere, cancel and <a href="/RomP/latest/troubleshooting/sync/">check the upload on that computer</a>. If the game opens with the wrong progress, <a href="/RomP/latest/troubleshooting/progress/">find the save you used last</a>.</p>
 
 <h2>Saves from other apps</h2>
-<p>RomP stores saves on RomM under the emulator that made them, the way RomM expects. Another app that runs the same emulator and syncs with RomM picks them up, and RomP picks up theirs. For example, DOS saves from DOSBox Pure carry over to and from <a href="https://github.com/rommapp/argosy-launcher">Argosy</a> on Android.</p>
-<p>When RomP has no local save, it can import a compatible in-game save from another emulator. RomM 5.5 or newer can convert saves for Nintendo DS, Game Boy Advance, Mega Drive, 32X, Master System and Game Gear.</p>
-<p>RomP also shares compatible save states with Argosy and RomM's web player. The apps must use the same emulator core; even then, a state may not work across all versions of that core. Use in-game saves when switching cores.</p>
+<p>RomP can use compatible in-game saves from other RomM clients. If there's no local save, RomM 5.5 or newer can also convert saves for Nintendo DS, Game Boy Advance, Mega Drive, 32X, Master System and Game Gear.</p>
+<p>With RomM 5.5 or newer, RomP <a href="/RomP/latest/understanding/saves/#sharing-save-states-with-romm-and-argosy">shares save state slots with RomM and Argosy</a>. If two different states use the same slot, you choose which stays there. RomP moves the other to a free slot.</p>
+<p>Use the same emulator core in both apps. If <a href="/RomP/latest/troubleshooting/states/#a-state-loads-in-romp-but-fails-in-argosy">an older state only opens in RomP</a>, load it in RomP 0.26.0 or newer and save it again in an empty slot.</p>
 
 <h2>Limits</h2>
 <ul>
-  <li>Xbox games (xemu) and PS3 games (RPCS3) keep their saves on your computer. They don't sync with RomM yet.</li>
-  <li>FAKE-08 keeps PICO-8 carts' saved progress but doesn't offer save states. The official PICO-8 option keeps its saves separate and doesn't sync with RomM.</li>
-  <li>In-game saves for Nintendo 3DS and PS Vita sync with RomM. PS Vita doesn't offer save states.</li>
-  <li>Save sync needs a RomM server. From RomM 5.4, the server also knows which version of each save every device holds.</li>
+  <li>Xbox, PS3 and the official PICO-8 program keep their saves on the computer where you play.</li>
+  <li>Wii U, PS Vita, ScummVM and FAKE-08 use the game's own save options. They don't support save states.</li>
 </ul>
 
 <nav class="doc-nav" aria-label="More about RomP">

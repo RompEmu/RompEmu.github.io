@@ -132,7 +132,7 @@
   <section class="play">
     <div class="play-head">
       <h2>Press Play</h2>
-      <p>RomP picks the right emulator for each console and sets it up for you. Games and BIOS files come from your RomM server, and games you download play offline. If your computer can already open RomM's library folder, you can <a href="/install/#local-library">play from it without downloading a second copy</a>.</p>
+      <p>RomP picks an emulator and sets it up for you. Download a game and start it once while connected so you can <a href="/RomP/latest/guides/offline/">play it offline</a>. If you already have access to <a href="/RomP/latest/guides/local-library/">RomM's library folder</a>, you can play from there without downloading another copy.</p>
     </div>
     <div class="shot play-shot" style="--src: url(img/play-800.webp)">
       <img class="framed" src="img/play-1600.webp" srcset="img/play-800.webp 800w, img/play-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 1000px" width="1600" height="1004" loading="lazy" alt="Comix Zone running in its own window over the RomP library">
@@ -145,6 +145,7 @@
       <li>PCSX2</li>
       <li>RPCS3</li>
       <li>Dolphin</li>
+      <li>Cemu</li>
       <li>xemu</li>
       <li>Flycast</li>
       <li>mGBA</li>
@@ -152,6 +153,7 @@
       <li>PPSSPP</li>
       <li>Azahar</li>
       <li>Vita3K</li>
+      <li>ScummVM</li>
       <li class="more"><a href="/systems/">Many more</a></li>
     </ul>
     <p class="cores-note">Most run as libretro cores. RomP provides builds of ARMSX2, FAKE-08 and the Apple silicon version of Vita3K. xemu and RPCS3 run as standalone apps.</p>
@@ -159,25 +161,25 @@
 
   <section class="play romm">
     <div class="play-head">
-      <p class="eyebrow">RomM 5.4</p>
+      <p class="eyebrow">From the browser</p>
       <h2>Send a game from RomM</h2>
-      <p>Choose Install on device in RomM, pick RomP, and the game starts downloading straight away. A card shows its progress, with a Play button when it's ready.</p>
+      <p>With RomM 5.4 or newer, choose <strong>Install on device</strong> and pick RomP. When the download finishes, press Play on the download card.</p>
     </div>
     <ul class="cores" aria-label="What RomP does with RomM 5.4">
       <li>Install on device</li>
       <li>Notifications in the sidebar</li>
       <li>Save sync that knows each device's version</li>
     </ul>
-    <p class="cores-note">RomP works with RomM 5.0 or newer. These need RomM 5.4 or newer.</p>
+    <p class="cores-note">If your server offers <a href="/RomP/latest/guides/romm-links/">Open in app</a>, use it to open the game's page in RomP on this computer without starting a download.</p>
   </section>
 
   <section class="play romm">
     <div class="play-head">
       <p class="eyebrow">RomM 5.5 and newer</p>
       <h2>Start another playthrough</h2>
-      <p>Give a new run its own name and saves, or pick an existing playthrough on the game page. For a supported single-ROM cartridge game, you can also choose a translation patch or hack from your library. RomM applies it on first play, and RomP keeps the patched copy for offline play.</p>
+      <p>Give a <a href="/RomP/latest/guides/playthroughs/">new playthrough</a> its own name and saves so you can come back to your first run later. You can also <a href="/RomP/latest/playing/patches/">play a translation or hack</a> and keep the original game intact.</p>
     </div>
-    <p class="cores-note">Open the <a href="/saves/#history">save history</a> on a new computer to find the run you want to continue.</p>
+    <p class="cores-note">Open the <a href="/RomP/latest/guides/history/">save history</a> on a new computer to find the run you want to continue.</p>
   </section>
 
   <section class="looks feature">
@@ -185,7 +187,7 @@
     <div class="looks-head">
       <p class="eyebrow">Looks</p>
       <h2>A look for every console</h2>
-      <p>Each console starts with the screen it was played on. Change it any time from the game menu. Smooth pixel art or sharpen 3D games. Where CRT looks are available, choose a clean or composite signal, or try the VHS tape look. Handheld screens can show LCD ghosting, and the Vectrex glows like its vector screen.</p>
+      <p>Each console starts with the screen it was played on. <a href="/RomP/latest/customizing/looks/">Change the look</a> in the game menu. Smooth pixel art or sharpen 3D games. Where CRT looks are available, choose a clean or composite signal, or try the VHS tape look. Handheld screens can show LCD ghosting, and the Vectrex glows like its vector screen.</p>
     </div>
     <div class="looks-grid">
       <figure class="switcher">
@@ -226,8 +228,8 @@
     <div class="cheevos-text">
       <p class="eyebrow">RetroAchievements</p>
       <h2>Earn achievements as you play</h2>
-      <p>Sign in with your <a href="https://retroachievements.org">RetroAchievements</a> account. You get popups and leaderboards, and hardcore mode once RetroAchievements approves RomP. Each game's page shows what you earned.</p>
-      <p>For games with Steam achievement data, RomM 5.5.2 or newer also shows the achievement list and worldwide unlock rates on the game page. Select <strong>Reveal hidden achievement</strong> to read an individual spoiler.</p>
+      <p><a href="/RomP/latest/achievements/retroachievements/">Connect your RetroAchievements account</a> to see unlocks as you play, compare leaderboard scores and check your progress on each game's page.</p>
+      <p>With RomM 5.5.2 or newer, you can also see <a href="/RomP/latest/achievements/steam/">Steam achievements</a> and worldwide unlock rates for games that have them.</p>
     </div>
     <div class="shot" style="--src: url(img/achievements.webp)">
       <picture>
@@ -248,7 +250,7 @@
     <div>
       <p class="eyebrow">Save states</p>
       <h2>Save anywhere</h2>
-      <p>Each save state has a picture of the moment. Saves sync with RomM, so you can continue on another computer. With RomM 5.5 or newer, you can also restore or pin an earlier save. <a href="/saves/">How save sync works</a></p>
+      <p><a href="/RomP/latest/playing/saves/#save-a-particular-moment">Save just before a tricky jump</a> and try it as many times as you like. Each save state has a picture so you can find it later. RomP syncs your saves with RomM so you can continue on another computer. <a href="/saves/">How save sync works</a></p>
     </div>
   </section>
 
@@ -260,7 +262,7 @@
     <div>
       <p class="eyebrow">Nintendo DS and 3DS</p>
       <h2>Two screens, two windows</h2>
-      <p>Each screen gets its own window. The mouse is the pen.</p>
+      <p><a href="/RomP/latest/systems/nintendo-ds/#arrange-the-two-screens">Arrange the screens</a> side by side or put one on a second monitor. Use the mouse as a stylus on the touch screen.</p>
     </div>
   </section>
 
@@ -271,7 +273,7 @@
     <div>
       <p class="eyebrow">Controllers</p>
       <h2>Choose a button on the controller</h2>
-      <p>Pick a system, select a button on its picture, then press the key or gamepad button you want to use. Every supported system has a layout, from the Game Boy to an arcade stick. PICO-8 and TIC-80 show their virtual controls.</p>
+      <p>Pick a system, select a button on its picture, then press the key or gamepad button you want to use. You can <a href="/RomP/latest/guides/controller/">set up different controls</a> for every system.</p>
     </div>
   </section>
 
@@ -282,9 +284,9 @@
       <li>Libretro games run in their own sandboxed processes.</li>
       <li>Light and dark modes, with interface sizes of 1x, 1.5x or 2x.</li>
       <li>Gamepads, light guns, mice and keyboards.</li>
-      <li>Remap controls for each console and choose your game menu shortcut.</li>
+      <li><a href="/RomP/latest/troubleshooting/mouse/#the-pointer-moves-too-fast-or-too-slowly">Adjust mouse speed</a> in games that capture the pointer.</li>
       <li>Browse regional versions, revisions and translations on one game page.</li>
-      <li>Change discs from the game menu without losing your save.</li>
+      <li><a href="/RomP/latest/playing/discs/">Change discs</a> from the game menu without losing your save.</li>
       <li>Use the two-player or four-player filter to find games listed for at least that many players. The filters also work offline.</li>
       <li>The whole app works with a controller.</li>
       <li>Picks up where you left off.</li>
